@@ -5,6 +5,8 @@ I build tools for working with AI coding agents. I'm a platform engineer by back
 ### What I'm using and refining
 
 - **[i.inc](https://github.com/firstprateek/i-inc)**: a personal company of AI engineers. Agent employees with their own machines and memories take tickets and hand back checked, reviewed, proven PRs.
+- **[Vastu](https://github.com/firstprateek/vastu)**: a Lit web-component design system built so AI agents can use it and verify their work, with generated contract tests, an MCP server, and an agent eval.
+- **[agent-team-up](https://github.com/firstprateek/agent-team-up)**: a local MCP hub, task board, and shared wiki for coordinating coding agents across Claude, Codex, Gemini, and local models.
 - **[Sparring](https://github.com/firstprateek/sparring)**: a writing coach in the margin. You write; it interviews you and critiques. Built on AHP and ACP.
 - **[Duet](https://github.com/firstprateek/duet)**: couple finances, in harmony. A private, local-first, end-to-end encrypted desktop app for two.
 
